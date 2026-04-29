@@ -1,0 +1,42 @@
+body {
+    background-color: #f4f7fb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.navbar-brand img {
+    max-height: 40px;
+    width: auto;
+}
+
+.custom-card {
+    border-radius: 18px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card {
+    border-radius: 20px;
+}
+
+.btn-primary,
+.btn-success {
+    font-weight: 600;
+}
+
+footer {
+    margin-top: 80px;
+}
+
+textarea,
+input {
+    border-radius: 12px !important;
+}
